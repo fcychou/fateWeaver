@@ -1,0 +1,5 @@
+{
+  "name": "FateWeaver: Infinite Adventure",
+  "description": "An infinite, AI-driven choose-your-own-adventure game with real-time image generation, inventory tracking, and dynamic quests.",
+  "requestFramePermissions": []
+}
